@@ -16,14 +16,14 @@ Grid 2 kolom, navigasi di bawah layar (NavigationBar), dan detail tersusun verti
 
 | Halaman daftar | Halaman detail |
 |---|---|
-| ![ponsel daftar](screenshots/ponsel-daftar.jpeg) | ![ponsel detail](screenshots/ponsel-detail.jpeg) |
+| ![ponsel daftar](screenshots/ponsel_daftar.jpeg) | ![ponsel detail](screenshots/ponsel_detail.jpeg) |
 
 ### Tablet / layar lebar (Chrome)
 Diambil dari Chrome dengan lebar jendela penuh, sehingga NavigationRail muncul di samping, grid memakai 4 kolom, dan detail tersusun berdampingan.
 
 | Halaman daftar | Halaman detail |
 |---|---|
-| ![tablet daftar](screenshots/tablet-daftar.png) | ![tablet detail](screenshots/tablet-detail.png) |
+| ![tablet daftar](screenshots/tablet_daftar.png) | ![tablet detail](screenshots/tablet_detail.png) |
 
 ## c. Keputusan responsif
 
